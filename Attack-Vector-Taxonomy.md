@@ -1,6 +1,6 @@
-This page lists all the known attack vectors of a fully trust-minimized clr.fund, with the purpose of deciding which to address vs. which to circumvent via trusted mechanisms for the MVP and each subsequent phase
+This page lists all* the known attack vectors of a fully trust-minimized clr.fund, with the purpose of deciding which to address vs. which to circumvent via trusted mechanisms for the MVP and each subsequent phase
 
-_This is a work in progress -- please add attack vectors that are missing_
+_*This is a work in progress -- please add attack vectors that are missing_
 
 ***
 
